@@ -1,0 +1,10 @@
+select.form-select option {
+  background-color: white !important;
+  color: black; /* Optional to ensure text stays visible */
+}
+
+select.form-select option:hover,
+select.form-select option:focus {
+  background-color: white !important;
+  color: black !important;
+}
